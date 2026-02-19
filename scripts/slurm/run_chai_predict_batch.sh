@@ -2,11 +2,11 @@
 #SBATCH --job-name=chai_predict           # Job name
 #SBATCH --output=logs/chai_batch_%A/chai_%A_%a.out     
 #SBATCH --error=logs/chai_batch_%A/chai_%A_%a.out   
-#SBATCH --time=01:00:00                    # Walltime (HH:MM:SS)
+#SBATCH --time=02:00:00                    # Walltime (HH:MM:SS)
 #SBATCH --partition=h100                    # Partition/queue name (adjust if needed)
 #SBATCH --gres=gpu:1                       # Request one GPU
-#SBATCH --mem=32G                          # Memory allocation
-#SBATCH --cpus-per-task=6                  # Number of CPU cores per task
+#SBATCH --mem=69G                          # Memory allocation
+#SBATCH --cpus-per-task=12                  # Number of CPU cores per task
 
 # Hardcoded variables:
 chai_py_path=scripts/python/chai_predict.py
